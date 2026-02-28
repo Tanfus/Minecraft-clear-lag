@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "clearlag",
+  "version": "${version}",
+  "name": "Clear Lag",
+  "description": "Mod Fabric qui nettoie périodiquement les items et orbes d'XP au sol pour réduire le lag serveur.",
+  "authors": [
+    "Codex"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.example.clearlag.ClearLagMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
